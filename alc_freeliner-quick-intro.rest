@@ -6,7 +6,7 @@ Tutorial
 * Create a series of paths to display info (left clicks, 'm'/<middle click>)
 * Create a shape ('n', <left clicks>)
 * Set its center ('c')
-* Give it a template (press <shift-'A')
+* Give it a template (press <shift>-'A')
 * Choose a parameter ('q' for color)
 * Change its value (press '3' and <enter>, use the <up>/<down> arrows)
 * <ctrl>-'s': save (this file must have to same name in order to load it)
