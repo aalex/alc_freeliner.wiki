@@ -1,5 +1,5 @@
 | KEY | Parameter Name | function |
-|:---:| -------------- | --------:|
+|:---:| -------------- | -------- |
 | `a` | animationMode | Each render mode has different animation modes |
 | `b` | renderMode | Different types of rendering, like brushes, lines, filled shape, text. |
 | `c` | placeCenter | Place center for geometryGroup. |
@@ -38,15 +38,15 @@
 | `%` | loadTemplate | Load sub template.
 | `>` | steps | Enter the sequencer, change steps.
 | `?` | clearSeq | Select templates and remove them from the sequencer
-|     |           |
-| `a` | selectAll | Select all templates.
-| `c` | clone | Clone templates, A -> B
-| `b` | groupAddTemplate | Add template to all geometryGroups having first template, A -> B.
-| `d` | customShape | Set custom shape for template.
-| `i` | reverseMouse | Reverse mouse on the X axis.
-| `r` | resetTemplate | Reset a template to default settings.
-| `s` | saveStuff | Save templates and geometry.
-| `o` | loadStuff | Load templates and geometry.
-| `l` | loadLED | Load LED file.
-| `m` | masking | Create mask.
-| `k` | showLEDmap | Show LED map.
+|     | CTRL combos          |
+| `ctrl-a` | selectAll | Select all templates.
+| `ctrl-c` | clone | Clone templates, A -> B
+| `ctrl-b` | groupAddTemplate | Add template to all geometryGroups having first template, A -> B.
+| `ctrl-d` | customShape | Set custom shape for template.
+| `ctrl-i` | reverseMouse | Reverse mouse on the X axis.
+| `ctrl-r` | resetTemplate | Reset a template to default settings.
+| `ctrl-s` | saveStuff | Save templates and geometry.
+| `ctrl-o` | loadStuff | Load templates and geometry.
+| `ctrl-l` | loadLED | Load LED file.
+| `ctrl-m` | masking | Create mask.
+| `ctrl-k` | showLEDmap | Show LED map.
