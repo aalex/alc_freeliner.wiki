@@ -10,6 +10,7 @@ Tutorial
 * Choose a parameter ('q' for color)
 * Change its value (press '3' and <enter>, use the <up>/<down> arrows)
 * <ctrl>-'s': save (this file must have to same name in order to load it)
+* '.' : enable/disable snapping to nodes/vertices
 
 Drawing shape paths
 -------------------
