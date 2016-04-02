@@ -1,5 +1,5 @@
-textureMode() can only be called between beginShape() and endShape()
-| Modes for : q |
+for `q`
+| value | Mode Name | description |
 |:-:|:--------| -------- |
 | 0 | Colorizer | None |
 | 1 | Colorizer | white |
