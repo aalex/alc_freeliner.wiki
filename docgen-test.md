@@ -1,6 +1,5 @@
-for `q`
 | value | Mode Name | description |
-|:-:|:--------| -------- |
+|:---:|:---| --- |
 | 0 | Colorizer | None |
 | 1 | Colorizer | white |
 | 2 | Colorizer | red |
