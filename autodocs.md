@@ -40,18 +40,19 @@
 | `?` | clearSeq |
  
 ### ctrl keys ###
+| key | action |
 |:---:|---|
-| `a` | selectAll |
-| `c` | clone |
-| `b` | groupAddTemplate |
-| `d` | customShape |
-| `i` | reverseMouse |
-| `r` | resetTemplate |
-| `s` | saveStuff |
-| `o` | loadStuff |
-| `l` | loadLED |
-| `m` | masking |
-| `k` | showLEDmap |
+| `ctrl+a` | selectAll |
+| `ctrl+c` | clone |
+| `ctrl+b` | groupAddTemplate |
+| `ctrl+d` | customShape |
+| `ctrl+i` | reverseMouse |
+| `ctrl+r` | resetTemplate |
+| `ctrl+s` | saveStuff |
+| `ctrl+o` | loadStuff |
+| `ctrl+l` | loadLED |
+| `ctrl+m` | masking |
+| `ctrl+k` | showLEDmap |
  
 | v |  for : PersegmentRender | Description |
 |:---:|---|---|
