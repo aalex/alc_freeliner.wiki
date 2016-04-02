@@ -151,3 +151,43 @@
 |:---:|---|---|
 | `0` | Elliptic | Makes a expanding circle with segment as final radius. |
  
+| b |  for : RenderModes | Description |
+|:---:|---|---|
+| `0` | BrushSegment | Render mode for drawing with brushes |
+| `1` | LineSegment | Draw lines related to segments |
+| `2` | PersegmentRender | Things that render per each segment |
+| `3` | GeometryRender | RenderModes that involve all segments. |
+| `4` | TextLine | Stuff that draws text |
+| `5` | CircularSegment | Circles and stuff |
+ 
+| h |  for : repetition | Description |
+|:---:|---|---|
+| `0` | linear | Linear movement |
+| `1` | square | Power of 2. |
+| `2` | sine | Sine ish |
+| `3` | cosine | cosine |
+| `4` | boost | half a sine |
+| `5` | random | random unitInterval every frame |
+| `6` | targetNoise | fake audio response |
+| `7` | fixed | fixed at 1.0 |
+| `8` | fixed | fixed at 0.5 |
+| `9` | fixed | fixed at 0.0 |
+ 
+| i |  for : Repeaters | Description |
+|:---:|---|---|
+| `0` | single | only draw template once |
+| `1` | EvenlySpaced | Render things evenly spaced |
+| `2` | EvenlySpacedWithZero | Render things evenly spaced with a fixed one at the begining and end |
+| `3` | ExpoSpaced | RenderMultiples but make em go faster |
+| `4` | TwoFull | Render twice in opposite directions |
+| `5` | TwoFull | Render twice in opposite directions |
+ 
+| u |  for : EnablingModes | Description |
+|:---:|---|---|
+| `0` | BrushSegment | Render mode for drawing with brushes |
+| `1` | LineSegment | Draw lines related to segments |
+| `2` | PersegmentRender | Things that render per each segment |
+| `3` | GeometryRender | RenderModes that involve all segments. |
+| `4` | TextLine | Stuff that draws text |
+| `5` | CircularSegment | Circles and stuff |
+ 
