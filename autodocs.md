@@ -184,10 +184,11 @@
  
 | u |  for : EnablingModes | Description |
 |:---:|---|---|
-| `0` | BrushSegment | Render mode for drawing with brushes |
-| `1` | LineSegment | Draw lines related to segments |
-| `2` | PersegmentRender | Things that render per each segment |
-| `3` | GeometryRender | RenderModes that involve all segments. |
-| `4` | TextLine | Stuff that draws text |
-| `5` | CircularSegment | Circles and stuff |
+| `0` | Disabler | Never render |
+| `1` | loop | always render |
+| `2` | Triggerable | only render if triggered |
+| `3` | Triggerable | only render if triggered |
+| `4` | SweepingEnabler | render per geometry from left to right |
+| `5` | SwoopingEnabler | render per geometry from right to left |
+| `6` | RandomEnabler | Maybe render |
  
