@@ -1,5 +1,12 @@
-| value | Mode Name | description |
-|:---:|:---| --- |
+| Modes for : |
+| 0 | AllSegments | Renders all segments |
+| 1 | SequentialSegments | Renders one segment per beat in order. |
+| 2 | RunThroughSegments | Render all segments in order in one beat. |
+| 3 | RandomSegment | Render a random segment per beat. |
+| 4 | FastRandomSegment | Render a different segment per frame |
+| 5 | SegmentBranch | Renders segment in branch level augmenting every beat |
+| 6 | RunThroughBranches | Render throught all the branch levels in one beat. |
+| Modes for : |
 | 0 | Colorizer | None |
 | 1 | Colorizer | white |
 | 2 | Colorizer | red |
@@ -31,7 +38,7 @@
 | 28 | CustomColor | Custom color for template. |
 | 29 | MillisFade | HSB fade goes along with millis. |
 | 30 | HSBLerp | HSB fade through beat. |
-| Modes for : e |
+| Modes for : |
 | 0 | mode | abstract |
 | 1 | mode | abstract |
 | 2 | mode | abstract |
@@ -41,36 +48,21 @@
 | 6 | mode | abstract |
 | 7 | mode | abstract |
 | 8 | mode | abstract |
-| Modes for : q |
-| 0 | Colorizer | None |
-| 1 | Colorizer | white |
-| 2 | Colorizer | red |
-| 3 | Colorizer | green |
-| 4 | Colorizer | blue |
-| 5 | Colorizer | black |
-| 6 | PalletteColor | Color of 0 index in colorPalette |
-| 7 | PalletteColor | Color of 1 index in colorPalette |
-| 8 | PalletteColor | Color of 2 index in colorPalette |
-| 9 | PalletteColor | Color of 3 index in colorPalette |
-| 10 | PalletteColor | Color of 4 index in colorPalette |
-| 11 | PalletteColor | Color of 5 index in colorPalette |
-| 12 | PalletteColor | Color of 6 index in colorPalette |
-| 13 | PalletteColor | Color of 7 index in colorPalette |
-| 14 | PalletteColor | Color of 8 index in colorPalette |
-| 15 | PalletteColor | Color of 9 index in colorPalette |
-| 16 | PalletteColor | Color of 10 index in colorPalette |
-| 17 | PalletteColor | Color of 11 index in colorPalette |
-| 18 | RepetitionColor | Cycles through colors of the pallette |
-| 19 | RandomPrimaryColor | Primary color that should change every beat. |
-| 20 | PrimaryBeatColor | Cycles through primary colors on beat. |
-| 21 | HSBFade | HSBFade stored on template/event. |
-| 22 | FlashyPrimaryColor | Random primary color every frame. |
-| 23 | FlashyGray | Random shades of gray. |
-| 24 | RGB | Random red green and blue value every frame. |
-| 25 | Strobe | Strobes white |
-| 26 | Flash | Flashes once per beat. |
-| 27 | JahColor | Red Green Yellow |
-| 28 | CustomColor | Custom color for template. |
-| 29 | MillisFade | HSB fade goes along with millis. |
-| 30 | HSBLerp | HSB fade through beat. |
-| Modes for : e |
+| Modes for : |
+| 0 | BrusPainter | Place brush onto segment. Affected by `e`. |
+| 1 | TwoBrusher | Brushes in twice on segment in oposing directions. |
+| 2 | OpositeBrusher | Brushing direction alternates each segment. |
+| Modes for : |
+| 0 | FunLine | Makes a line between pointA and a position. |
+| 1 | FullLine | Draws a line on a segment, not animated. |
+| 2 | MiddleLine | line that expands from the middle of a segment. |
+| 3 | TrainLine | Line that comes out of point A and exits through pointB |
+| 4 | Maypole | Draw a line from center to position. |
+| 5 | SegToSeg | Draws a line from a point on a segment to a point on a different segment. Affected by `e` |
+| Modes for : |
+| 0 | Painter | Paints stuff |
+| 1 | Painter | Paints stuff |
+| Modes for : |
+| 0 | TextWritter | Simple way of displaying a segment's text |
+| Modes for : |
+| 0 | Elliptic | Makes a expanding circle with segment as final radius. |
