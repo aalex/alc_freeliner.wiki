@@ -10,7 +10,7 @@ Tutorial
 * Choose a parameter ('q' for color)
 * Change its value (press '3' and <enter>, use the <up>/<down> arrows)
 * <ctrl>-'s': save (this file must have to same name in order to load it)
-* '.' : enable/disable snapping to nodes/vertices
+
 
 Drawing shape paths
 -------------------
@@ -24,6 +24,8 @@ Drawing shape paths
 * ] : snap to distance from last point
 * [ : snap to angle from last point (you must enable ], for now)
 * <escape> : delete shape (click on a shape and press tab to select a shape with the mouse)
+* '.' : enable/disable snapping to nodes/vertices
+* To move a point, mouse over it, press <alt>, click and drag it.
 
 Rendering
 ---------
