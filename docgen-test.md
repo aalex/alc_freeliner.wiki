@@ -1,3 +1,58 @@
+### keys ###
+| key | parameter |
+|:---:|---|
+| a | animationMode |
+| b | renderMode |
+| c | placeCenter |
+| d | setShape |
+| e | enterpolator |
+| f | fillColor |
+| g | grid/size |
+| h | easingMode |
+| i | repetitonMode |
+| j | reverseMode |
+| k | strokeAlpha |
+| l | fillAlpha |
+| m | breakLine |
+| n | newItem |
+| o | rotation |
+| p | layer |
+| q | strkColor |
+| r | polka |
+| s | size |
+| t | tempo |
+| u | enabler |
+| v | segmentSelector |
+| w | strkWeigth |
+| x | beatMultiplier |
+| y | tracers |
+| , | showTags |
+| / | showLines |
+| . | snapping |
+| | | enterText |
+| ] | fixedLenght |
+| [ | fixedAngle |
+| - | decreaseValue |
+| = | increaseValue |
+| $ | saveTemplate |
+| % | loadTemplate |
+| > | steps |
+| ? | clearSeq |
+ 
+### ctrl keys ###
+|:---:|---|
+| a | selectAll |
+| c | clone |
+| b | groupAddTemplate |
+| d | customShape |
+| i | reverseMouse |
+| r | resetTemplate |
+| s | saveStuff |
+| o | loadStuff |
+| l | loadLED |
+| m | masking |
+| k | showLEDmap |
+ 
 | v |  for : PersegmentRender | Description |
 |:---:|---|---|
 | 0 | AllSegments | Renders all segments |
