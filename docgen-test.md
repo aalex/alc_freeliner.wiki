@@ -1,4 +1,5 @@
-| Modes for : |
+| Modes for :v | for : PersegmentRender | 
+|:---:|---|---|
 | 0 | AllSegments | Renders all segments |
 | 1 | SequentialSegments | Renders one segment per beat in order. |
 | 2 | RunThroughSegments | Render all segments in order in one beat. |
@@ -6,7 +7,8 @@
 | 4 | FastRandomSegment | Render a different segment per frame |
 | 5 | SegmentBranch | Renders segment in branch level augmenting every beat |
 | 6 | RunThroughBranches | Render throught all the branch levels in one beat. |
-| Modes for : |
+| Modes for :q | for : Colorizers | 
+|:---:|---|---|
 | 0 | Colorizer | None |
 | 1 | Colorizer | white |
 | 2 | Colorizer | red |
@@ -38,31 +40,37 @@
 | 28 | CustomColor | Custom color for template. |
 | 29 | MillisFade | HSB fade goes along with millis. |
 | 30 | HSBLerp | HSB fade through beat. |
-| Modes for : |
-| 0 | mode | abstract |
-| 1 | mode | abstract |
-| 2 | mode | abstract |
-| 3 | mode | abstract |
-| 4 | mode | abstract |
-| 5 | mode | abstract |
-| 6 | mode | abstract |
-| 7 | mode | abstract |
-| 8 | mode | abstract |
-| Modes for : |
+| Modes for :e | for : Enterpolators | 
+|:---:|---|---|
+| 0 | Interpolator | Pics a position in relation to a segment |
+| 1 | CenterSender | Moves between pointA and center |
+| 2 | CenterSender | Moves between pointA and center |
+| 3 | HalfWayInterpolator | Moves along segment, but halfway to center. |
+| 4 | RandomExpandingInterpolator | Provides an expanding random position between segment and center. |
+| 5 | RandomInterpolator | Provides random position between segment and center. |
+| 6 | DiameterInterpolator | Rotates with segments as diameter. |
+| 7 | RadiusInterpolator | Rotates with segments as Radius. |
+| 8 | SegmentOffsetInterpolator | Prototype thing that offsets the position according to segments X position. |
+| Modes for :a | for : BrushSegment | 
+|:---:|---|---|
 | 0 | BrusPainter | Place brush onto segment. Affected by `e`. |
 | 1 | TwoBrusher | Brushes in twice on segment in oposing directions. |
 | 2 | OpositeBrusher | Brushing direction alternates each segment. |
-| Modes for : |
+| Modes for :a | for : LineSegment | 
+|:---:|---|---|
 | 0 | FunLine | Makes a line between pointA and a position. |
 | 1 | FullLine | Draws a line on a segment, not animated. |
 | 2 | MiddleLine | line that expands from the middle of a segment. |
 | 3 | TrainLine | Line that comes out of point A and exits through pointB |
 | 4 | Maypole | Draw a line from center to position. |
 | 5 | SegToSeg | Draws a line from a point on a segment to a point on a different segment. Affected by `e` |
-| Modes for : |
+| Modes for :a | for : GeometryRender | 
+|:---:|---|---|
 | 0 | Painter | Paints stuff |
 | 1 | Painter | Paints stuff |
-| Modes for : |
+| Modes for :a | for : TextLine | 
+|:---:|---|---|
 | 0 | TextWritter | Simple way of displaying a segment's text |
-| Modes for : |
+| Modes for :a | for : CircularSegment | 
+|:---:|---|---|
 | 0 | Elliptic | Makes a expanding circle with segment as final radius. |
