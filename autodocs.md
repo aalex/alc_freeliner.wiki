@@ -110,6 +110,19 @@
 | `7` | RadiusInterpolator | Rotates with segments as Radius. |
 | `8` | SegmentOffsetInterpolator | Prototype thing that offsets the position according to segments X position. |
  
+| d |  for : segmentPainter | Description |
+|:---:|---|---|
+| `0` | PointBrush | Adjust its size with `w`. |
+| `1` | line | Perpendicular line brush |
+| `2` | circle | Brush witha circular appearance. |
+| `3` | chevron | Chevron v shaped style brush |
+| `4` | square | Square shaped brush |
+| `5` | + | + shaped brush |
+| `6` | triangle | Triangular brush. |
+| `7` | sprinkle | ms paint grafiti style |
+| `8` | leaf | legalize it |
+| `9` | custom | Template custom shape, add template to geometryGroup and press `ctrl-d` to set as custom shape. |
+ 
 | a |  for : BrushSegment | Description |
 |:---:|---|---|
 | `0` | BrusPainter | Place brush onto segment. Affected by `e`. |
