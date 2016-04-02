@@ -1,4 +1,4 @@
-| Modes for :v | for : PersegmentRender | 
+| v |  for : PersegmentRender | Description |
 |:---:|---|---|
 | 0 | AllSegments | Renders all segments |
 | 1 | SequentialSegments | Renders one segment per beat in order. |
@@ -7,7 +7,7 @@
 | 4 | FastRandomSegment | Render a different segment per frame |
 | 5 | SegmentBranch | Renders segment in branch level augmenting every beat |
 | 6 | RunThroughBranches | Render throught all the branch levels in one beat. |
-| Modes for :q | for : Colorizers | 
+| q |  for : Colorizers | Description |
 |:---:|---|---|
 | 0 | Colorizer | None |
 | 1 | Colorizer | white |
@@ -40,7 +40,7 @@
 | 28 | CustomColor | Custom color for template. |
 | 29 | MillisFade | HSB fade goes along with millis. |
 | 30 | HSBLerp | HSB fade through beat. |
-| Modes for :e | for : Enterpolators | 
+| e |  for : Enterpolators | Description |
 |:---:|---|---|
 | 0 | Interpolator | Pics a position in relation to a segment |
 | 1 | CenterSender | Moves between pointA and center |
@@ -51,12 +51,12 @@
 | 6 | DiameterInterpolator | Rotates with segments as diameter. |
 | 7 | RadiusInterpolator | Rotates with segments as Radius. |
 | 8 | SegmentOffsetInterpolator | Prototype thing that offsets the position according to segments X position. |
-| Modes for :a | for : BrushSegment | 
+| a |  for : BrushSegment | Description |
 |:---:|---|---|
 | 0 | BrusPainter | Place brush onto segment. Affected by `e`. |
 | 1 | TwoBrusher | Brushes in twice on segment in oposing directions. |
 | 2 | OpositeBrusher | Brushing direction alternates each segment. |
-| Modes for :a | for : LineSegment | 
+| a |  for : LineSegment | Description |
 |:---:|---|---|
 | 0 | FunLine | Makes a line between pointA and a position. |
 | 1 | FullLine | Draws a line on a segment, not animated. |
@@ -64,13 +64,13 @@
 | 3 | TrainLine | Line that comes out of point A and exits through pointB |
 | 4 | Maypole | Draw a line from center to position. |
 | 5 | SegToSeg | Draws a line from a point on a segment to a point on a different segment. Affected by `e` |
-| Modes for :a | for : GeometryRender | 
+| a |  for : GeometryRender | Description |
 |:---:|---|---|
 | 0 | Painter | Paints stuff |
 | 1 | Painter | Paints stuff |
-| Modes for :a | for : TextLine | 
+| a |  for : TextLine | Description |
 |:---:|---|---|
 | 0 | TextWritter | Simple way of displaying a segment's text |
-| Modes for :a | for : CircularSegment | 
+| a |  for : CircularSegment | Description |
 |:---:|---|---|
 | 0 | Elliptic | Makes a expanding circle with segment as final radius. |
