@@ -7,6 +7,7 @@
 | 4 | FastRandomSegment | Render a different segment per frame |
 | 5 | SegmentBranch | Renders segment in branch level augmenting every beat |
 | 6 | RunThroughBranches | Render throught all the branch levels in one beat. |
+ 
 | q |  for : Colorizers | Description |
 |:---:|---|---|
 | 0 | Colorizer | None |
@@ -40,6 +41,7 @@
 | 28 | CustomColor | Custom color for template. |
 | 29 | MillisFade | HSB fade goes along with millis. |
 | 30 | HSBLerp | HSB fade through beat. |
+ 
 | e |  for : Enterpolators | Description |
 |:---:|---|---|
 | 0 | Interpolator | Pics a position in relation to a segment |
@@ -51,11 +53,13 @@
 | 6 | DiameterInterpolator | Rotates with segments as diameter. |
 | 7 | RadiusInterpolator | Rotates with segments as Radius. |
 | 8 | SegmentOffsetInterpolator | Prototype thing that offsets the position according to segments X position. |
+ 
 | a |  for : BrushSegment | Description |
 |:---:|---|---|
 | 0 | BrusPainter | Place brush onto segment. Affected by `e`. |
 | 1 | TwoBrusher | Brushes in twice on segment in oposing directions. |
 | 2 | OpositeBrusher | Brushing direction alternates each segment. |
+ 
 | a |  for : LineSegment | Description |
 |:---:|---|---|
 | 0 | FunLine | Makes a line between pointA and a position. |
@@ -64,13 +68,17 @@
 | 3 | TrainLine | Line that comes out of point A and exits through pointB |
 | 4 | Maypole | Draw a line from center to position. |
 | 5 | SegToSeg | Draws a line from a point on a segment to a point on a different segment. Affected by `e` |
+ 
 | a |  for : GeometryRender | Description |
 |:---:|---|---|
 | 0 | Painter | Paints stuff |
 | 1 | Painter | Paints stuff |
+ 
 | a |  for : TextLine | Description |
 |:---:|---|---|
 | 0 | TextWritter | Simple way of displaying a segment's text |
+ 
 | a |  for : CircularSegment | Description |
 |:---:|---|---|
 | 0 | Elliptic | Makes a expanding circle with segment as final radius. |
+ 
